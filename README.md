@@ -29,6 +29,8 @@ Cloud Campus aims to address this problem by proposing a centralized online spac
 - Students may miss important updates or new files.
 - Finding specific lecture notes and resources can take time.
 - Students may have difficulty keeping their study materials organized.
+
+Students may also miss updated course materials, which affects their exam preparation.
 ## 💡 3. Proposed Solution
 
 We propose Cloud Campus, a centralized cloud-based space where students can access their academic materials in an organized and convenient way.
