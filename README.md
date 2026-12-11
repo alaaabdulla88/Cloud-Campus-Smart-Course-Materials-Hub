@@ -99,3 +99,30 @@ It does not include application development, database implementation, or actual 
 ---
 
 ### Start Small. Learn Together. Make Campus Learning Easier! ☁️
+
+
+## Proposed Solution
+
+Cloud Campus is a proposed centralized online space that helps university students access and organize their course materials in one place.
+
+Instead of searching through different groups and platforms, students would be able to find their academic resources in an organized and accessible environment.
+
+### Main Features
+
+- **Centralized Materials:** Provide one place for course notes, lecture files, and study resources.
+- **Course Organization:** Organize materials according to courses and subjects.
+- **Easy Access:** Make it easier for students to find the resources they need.
+- **Updated Materials:** Help students identify the latest shared course materials.
+- **Assignment Organization:** Keep course-related assignments and resources organized.
+
+### Target Users
+
+- University students.
+- Course instructors.
+- Teaching assistants.
+
+### Expected Benefits
+
+1. Save students time when searching for academic materials.
+2. Improve the organization of course resources.
+3. Make sharing and accessing learning materials easier.
