@@ -27,9 +27,9 @@ This document describes the responsibilities and contributions of each team memb
 
 ## 👩‍💻 Team Member 2 – Student B
 
-**Name:** [Teammate's Full Name]
+**Name:** Eman Fayez kassem Abdelkreem Abdalla
 
-**GitHub Username:** [Teammate's GitHub Username]
+**GitHub Username:** eman2912005
 
 ### Responsibilities
 
