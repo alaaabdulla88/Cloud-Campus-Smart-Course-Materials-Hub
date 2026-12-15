@@ -20,55 +20,12 @@ Cloud Campus aims to address this problem by proposing a centralized online spac
 
  Main Challenges:
 
-- Course materials are scattered across different platforms.
-  
-- Students may miss important updates or new files.
-  
-- Finding specific lecture notes and resources can take time.
-  
-- Students may have difficulty keeping their study materials organized.
+-Course materials are scattered across different platforms.
+-Students may miss important updates or new files.
+-Finding specific lecture notes and resources can take time.
+-Students may have difficulty keeping their study materials organized.
 
-## 3. Proposed Solution
-
-We propose Cloud Campus, a centralized cloud-based space where students can access their academic materials in an organized and convenient way.
-
-Key Features
-
-Centralized Storage: Keep course materials in one organized location.
-
-Course Categories: Organize resources by subject, semester, and academic year.
-
-Easy File Access: Access learning materials from different devices.
-
-Updated Resources: Make updated versions of course materials easier to identify.
-
-Assignment Organization: Keep assignments and related resources organized.
-
-Secure Access: Provide access to authorized students and instructors.
-
-👥 4. Target Users
-
-Our proposed service is designed for:
-
-University Students: To access lectures, assignments, and study resources.
-
-University Instructors: To share educational materials with students.
-
-Academic Departments: To organize and distribute course resources.
-
-⭐ 5. Expected Benefits
-
-Better Organization: All course materials are arranged in one place.
-
-Time Saving: Students spend less time searching for academic files.
-
-Easy Accessibility: Learning resources can be accessed from different devices.
-
-Improved Collaboration: Students and instructors can share educational resources more efficiently.
-
-Reduced File Confusion: Clear organization helps students identify the latest materials.
-
-## ☁️ 6. Role of Cloud Computing
+## ☁️ 2. Role of Cloud Computing
 
 Cloud computing provides the technological foundation for the proposed service.
 
@@ -80,7 +37,7 @@ It can support:
 - Sharing and collaboration.
 - Centralized management of learning materials.
 
-## 🎯 7. Project Objectives
+## 🎯 3. Project Objectives
 
 - Explore a practical university use case for cloud computing.
 - Understand how cloud services can improve educational activities.
@@ -88,13 +45,13 @@ It can support:
 - Learn task organization using Issues.
 - Apply collaboration using Branches, Commits, and Pull Requests.
 
-## 🛠️ 8. Tools Used
+## 🛠️ 4. Tools Used
 
 - GitHub: Project organization and team collaboration.
 - Markdown: Project documentation.
 - Cloud Computing Concepts: The foundation of our proposed idea.
 
-## 📚 9. Project Scope
+## 📚 5. Project Scope
 
 This is an educational GitHub collaboration project.
 
