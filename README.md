@@ -32,7 +32,7 @@ Cloud Campus aims to address this problem by proposing a centralized online spac
 
 We propose Cloud Campus, a centralized cloud-based space where students can access their academic materials in an organized and convenient way.
 
-Key Features
+Key Features:
 
 - Centralized Storage: Keep course materials in one organized location.
 
@@ -96,7 +96,7 @@ It can support:
 
 ## 👩‍💻 9. Team Members
 
-Please check team-contributions.md for team members and their responsibilities.
+Please check [team-contributions.md](./team-contributions.md) for team members and their responsibilities.
 
 ## 📚 10. Project Scope
 
