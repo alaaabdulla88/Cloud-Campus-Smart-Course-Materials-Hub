@@ -34,29 +34,29 @@ We propose Cloud Campus, a centralized cloud-based space where students can acce
 
 Key Features
 
-Centralized Storage: Keep course materials in one organized location.
+- Centralized Storage: Keep course materials in one organized location.
 
-Course Categories: Organize resources by subject, semester, and academic year.
+- Course Categories: Organize resources by subject, semester, and academic year.
 
-Easy File Access: Access learning materials from different devices.
+- Easy File Access: Access learning materials from different devices.
 
-Updated Resources: Make updated versions of course materials easier to identify.
+- Updated Resources: Make updated versions of course materials easier to identify.
 
-Assignment Organization: Keep assignments and related resources organized.
+- Assignment Organization: Keep assignments and related resources organized.
 
-Secure Access: Provide access to authorized students and instructors.
+- Secure Access: Provide access to authorized students and instructors.
 
-👥 4. Target Users
+## 👥 4. Target Users
 
 Our proposed service is designed for:
 
-University Students: To access lectures, assignments, and study resources.
+- University Students: To access lectures, assignments, and study resources.
 
-University Instructors: To share educational materials with students.
+- University Instructors: To share educational materials with students.
 
-Academic Departments: To organize and distribute course resources.
+- Academic Departments: To organize and distribute course resources.
 
-⭐ 5. Expected Benefits
+## ⭐ 5. Expected Benefits
 
 Better Organization: All course materials are arranged in one place.
 
@@ -94,7 +94,11 @@ It can support:
 - Markdown: Project documentation.
 - Cloud Computing Concepts: The foundation of our proposed idea.
 
-## 📚 9. Project Scope
+## 👩‍💻 9. Team Members
+
+Please check team-contributions.md for team members and their responsibilities.
+
+## 📚 10. Project Scope
 
 This is an educational GitHub collaboration project.
 
