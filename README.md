@@ -10,6 +10,21 @@ Cloud Campus is a proposed cloud-based educational space designed to help univer
 
 The project explores how cloud computing can improve the academic experience by making learning resources easier to access, share, and organize.
 
+## 🚩 2. Problem Statement
+
+University students often receive lecture materials, assignments, and study resources through different platforms, social media groups, and messaging applications.
+
+This can make it difficult to find the correct files, keep track of updated materials, and access important academic resources when needed.
+
+Cloud Campus aims to address this problem by proposing a centralized online space where students can easily access and organize their academic materials.
+
+ Main Challenges:
+
+-Course materials are scattered across different platforms.
+-Students may miss important updates or new files.
+-Finding specific lecture notes and resources can take time.
+-Students may have difficulty keeping their study materials organized.
+
 ## ☁️ 2. Role of Cloud Computing
 
 Cloud computing provides the technological foundation for the proposed service.
